@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "学而",
+    "title": "学而篇第一",
+    "verse_count": 16
+  },
+  {
+    "id": 2,
+    "name": "为政",
+    "title": "为政篇第二",
+    "verse_count": 24
+  },
+  {
+    "id": 3,
+    "name": "八佾",
+    "title": "八佾篇第三",
+    "verse_count": 26
+  },
+  {
+    "id": 4,
+    "name": "里仁",
+    "title": "里仁篇第四",
+    "verse_count": 26
+  },
+  {
+    "id": 5,
+    "name": "公冶长",
+    "title": "公冶长篇第五",
+    "verse_count": 28
+  },
+  {
+    "id": 6,
+    "name": "雍也",
+    "title": "雍也篇第六",
+    "verse_count": 30
+  },
+  {
+    "id": 7,
+    "name": "述而",
+    "title": "述而篇第七",
+    "verse_count": 38
+  },
+  {
+    "id": 8,
+    "name": "泰伯",
+    "title": "泰伯篇第八",
+    "verse_count": 21
+  },
+  {
+    "id": 9,
+    "name": "子罕",
+    "title": "子罕篇第九",
+    "verse_count": 31
+  },
+  {
+    "id": 10,
+    "name": "乡党",
+    "title": "乡党篇第十",
+    "verse_count": 27
+  },
+  {
+    "id": 11,
+    "name": "先进",
+    "title": "先进篇第十一",
+    "verse_count": 26
+  },
+  {
+    "id": 12,
+    "name": "颜渊",
+    "title": "颜渊篇第十二",
+    "verse_count": 24
+  },
+  {
+    "id": 13,
+    "name": "子路",
+    "title": "子路篇第十三",
+    "verse_count": 30
+  },
+  {
+    "id": 14,
+    "name": "宪问",
+    "title": "宪问篇第十四",
+    "verse_count": 44
+  },
+  {
+    "id": 15,
+    "name": "卫灵公",
+    "title": "卫灵公篇第十五",
+    "verse_count": 42
+  },
+  {
+    "id": 16,
+    "name": "季氏",
+    "title": "季氏篇第十六",
+    "verse_count": 14
+  },
+  {
+    "id": 17,
+    "name": "阳货",
+    "title": "阳货篇第十七",
+    "verse_count": 26
+  },
+  {
+    "id": 18,
+    "name": "微子",
+    "title": "微子篇第十八",
+    "verse_count": 11
+  },
+  {
+    "id": 19,
+    "name": "子张",
+    "title": "子张篇第十九",
+    "verse_count": 25
+  },
+  {
+    "id": 20,
+    "name": "尧曰",
+    "title": "尧曰篇第二十",
+    "verse_count": 3
+  }
+]
